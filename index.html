@@ -240,7 +240,7 @@
     </div>
     <div class="hero-frame">
       <div class="inner">
-        <video controls muted playsinline preload="metadata" src="Video Editing Showreel _ Portfolio.mp4" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></video>
+        <video controls muted playsinline preload="metadata" src="Video Editing Showreel _ Portfolio.mp4#t=0.5" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"></video>
       </div>
     </div>
   </div>
@@ -361,7 +361,7 @@
   function buildCard(clip){
     const card = document.createElement('div');
     card.className = 'vcard';
-    card.innerHTML = `<video controls muted playsinline preload="metadata" poster="${posterSVG(clip.glow1, clip.glow2)}" ${clip.video ? `src="${clip.video}"` : ''}></video>`;
+    card.innerHTML = `<video controls muted playsinline preload="metadata" ${clip.video ? `src="${clip.video}#t=0.5"` : `poster="${posterSVG(clip.glow1, clip.glow2)}"`}></video>`;
     return card;
   }
 
